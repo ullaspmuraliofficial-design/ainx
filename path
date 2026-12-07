@@ -1,0 +1,118 @@
+Build 01a23408-b39b-7110-9d59-98fff5e28445 started
+Source: previous deployment source
+
+[1;36m==> Restoring previous source[0m
+Restoring source files from the last successful deployment
+[32mRestore completed in 0.1s[0m
+Source ready, build will begin shortly...
+
+[1;36m==> Preparing build[0m
+Node.js:            24
+Runtime:            Node.js
+Package manager:    npm
+Build command:      npm run build
+Output directory:   .next
+Entry file:         none
+Application type:   Next.js
+Mode:               publish
+Environment:        variables loaded from .env
+Staging source files
+
+[1;36m==> Installing dependencies[0m
+Running "npm install"
+npm warn deprecated eslint@9.39.5: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 371 packages, and audited 372 packages in 6s
+
+146 packages are looking for funding
+  run `npm fund` for details
+
+1 critical severity vulnerability
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+[32mDependencies installed in 5.6s[0m
+
+[1;36m==> Building[0m
+Running "npm run build"
+
+> nextjs-site@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 20ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.1s
+  Running TypeScript ...
+  Finished TypeScript in 2.7s ...
+  Collecting page data using 28 workers ...
+  Generating static pages using 28 workers (0/27) ...
+  Generating static pages using 28 workers (6/27) 
+  Generating static pages using 28 workers (13/27) 
+  Generating static pages using 28 workers (20/27) 
+✓ Generating static pages using 28 workers (27/27) in 454ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ƒ /admin
+├ ƒ /admin/account
+├ ƒ /admin/leads/[id]
+├ ƒ /admin/login
+├ ƒ /admin/pipeline
+├ ƒ /api/admin/export
+├ ƒ /api/admin/leads/[id]
+├ ƒ /api/admin/login
+├ ƒ /api/admin/logout
+├ ƒ /api/admin/password
+├ ƒ /api/chat
+├ ƒ /api/contact
+├ ƒ /api/whatsapp
+├ ○ /contact
+├ ○ /films
+├   /films/[slug]
+│ ├ ● /films/too-close-but-too-far
+│ ├ ● /films/the-hero-pen
+│ ├ ● /films/ajmal-group-75-years
+│ └ ● [+7 more paths]
+├ ○ /portfolio
+├ ○ /robots.txt
+├ ○ /services
+├   /services/[slug]
+│ ├ ● /services/film-cinematography
+│ ├ ● /services/photography
+│ ├ ● /services/editing-colour
+│ └ ● [+2 more paths]
+├ ○ /showcase
+├ ○ /showreel
+└ ○ /sitemap.xml
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+
+[32mBuild completed in 8.4s[0m
+
+[1;36m==> Publishing[0m
+Detected Next.js standalone server output
+Copying build output to version 01a23408-b39b-7110-9d59-98fff5e28445
+Switching "current" to the new version
+Syncing public_html
+[32mPublished in 0.8s[0m
+
+[1;36m==> Restarting application[0m
+Reloading server configuration
+Restarting Node.js server
+[32mApplication restarted in 0.1s[0m
+[32mDeployment completed in 18.1s[0m
